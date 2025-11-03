@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file>sound/Alarm.mp3</file>
+        <file>icons/pump_on.png</file>
+        <file>icons/pump_off.png</file>
+    </qresource>
+</RCC>
